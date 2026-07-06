@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shello Travels — Your Mermaid Guide to the Seven Seas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">🐚 Shello Travels</a>
+      <ul class="nav-links">
+        <li><a href="#cruises">Cruises</a></li>
+        <li><a href="#carnival">Carnivals</a></li>
+        <li><a href="#quiz">Find Your Cruise</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="nav-cta">Book Now</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+    <ul class="nav-mobile" id="nav-mobile">
+      <li><a href="#cruises">Cruises</a></li>
+      <li><a href="#carnival">Carnivals</a></li>
+      <li><a href="#quiz">Find Your Cruise</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <!-- Animated bubbles -->
+      <div class="bubbles">
+        <span class="bubble"></span><span class="bubble"></span><span class="bubble"></span>
+        <span class="bubble"></span><span class="bubble"></span><span class="bubble"></span>
+        <span class="bubble"></span><span class="bubble"></span>
+      </div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">✦ Your Mermaid Travel Guide ✦</p>
+      <h1 class="hero-title">The Ocean is<br><em>Calling Your Name</em></h1>
+      <p class="hero-sub">Cruise travel, curated with magic. Virgin Voyages, Disney, Alaska & carnivals around the world — all planned by your very own mermaid agent.</p>
+      <div class="hero-actions">
+        <a href="#quiz" class="btn btn-primary">Find My Perfect Cruise</a>
+        <a href="#cruises" class="btn btn-outline">Explore Voyages</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Dive in</span>
+      <div class="scroll-line"></div>
+    </div>
+    <!-- Wave bottom -->
+    <div class="wave-divider hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#faf7f2"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <div class="container">
+      <p class="section-eyebrow">Welcome Aboard</p>
+      <h2 class="section-title">Not your average<br><em>travel agent</em></h2>
+      <p class="intro-text">[Intro paragraph placeholder — tell your story here. Who you are, why you love cruise travel, and what makes Shello Travels different. Make it warm, fun, and unmistakably you.]</p>
+      <div class="intro-stats">
+        <div class="stat"><span class="stat-num">✦</span><span class="stat-label">Cruise Specialist</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">✦</span><span class="stat-label">Mermaid Approved</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">✦</span><span class="stat-label">Zero Airport Stress</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAVE -->
+  <div class="wave-section">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,20 1440,30 L1440,60 L0,60 Z" fill="#0a3d4e"/>
+    </svg>
+  </div>
+
+  <!-- CRUISE LINES -->
+  <section class="cruises" id="cruises">
+    <div class="container">
+      <p class="section-eyebrow light">Set Sail With</p>
+      <h2 class="section-title light">Curated Voyages<br><em>for Every Soul</em></h2>
+      <div class="cruise-grid">
+
+        <!-- Virgin Voyages -->
+        <div class="cruise-card" data-line="virgin">
+          <div class="cruise-card-img placeholder-img">
+            <div class="placeholder-label">Virgin Voyages Ship Photo</div>
+            <div class="cruise-card-badge">Adults Only</div>
+          </div>
+          <div class="cruise-card-body">
+            <div class="cruise-line-tag virgin-tag">Virgin Voyages</div>
+            <h3>The Adults-Only Revolution</h3>
+            <p>No kids. No buffets. No formal nights. Just you, an open bar, and 20+ restaurants included in every fare. The coolest cruise experience on the water.</p>
+            <ul class="cruise-perks">
+              <li>🍹 All drinks included</li>
+              <li>🍽️ All dining included</li>
+              <li>💃 Adults 18+ only</li>
+              <li>🚢 Sails from NYC</li>
+            </ul>
+            <a href="#" class="btn btn-cruise">Book with Virgin →</a>
+          </div>
+        </div>
+
+        <!-- Disney Cruise -->
+        <div class="cruise-card" data-line="disney">
+          <div class="cruise-card-img placeholder-img">
+            <div class="placeholder-label">Disney Cruise Ship Photo</div>
+            <div class="cruise-card-badge">Magic at Sea</div>
+          </div>
+          <div class="cruise-card-body">
+            <div class="cruise-line-tag disney-tag">Disney Cruise Line</div>
+            <h3>Where Magic Meets the Ocean</h3>
+            <p>Broadway-quality shows, beloved characters, and an experience that genuinely delights every age. Disney Cruise Line isn't just for kids — it's for everyone who still believes in magic.</p>
+            <ul class="cruise-perks">
+              <li>🏰 Character meet & greets</li>
+              <li>🎭 Broadway-style shows</li>
+              <li>🏝️ Private island stops</li>
+              <li>✨ All ages welcome</li>
+            </ul>
+            <a href="#contact" class="btn btn-cruise">Inquire Now →</a>
+          </div>
+        </div>
+
+        <!-- Alaska -->
+        <div class="cruise-card" data-line="alaska">
+          <div class="cruise-card-img placeholder-img">
+            <div class="placeholder-label">Alaska Glacier Cruise Photo</div>
+            <div class="cruise-card-badge">Bucket List</div>
+          </div>
+          <div class="cruise-card-body">
+            <div class="cruise-line-tag alaska-tag">Alaska Cruises</div>
+            <h3>Glaciers, Whales & Wild Beauty</h3>
+            <p>Bald eagles overhead. Glaciers the size of buildings. Whales breaching at sunrise. Alaska is unlike anything else on earth — and a cruise is the most breathtaking way to see it.</p>
+            <ul class="cruise-perks">
+              <li>🐋 Whale watching</li>
+              <li>🧊 Glacier Bay access</li>
+              <li>🦅 Wildlife everywhere</li>
+              <li>🌄 Midnight sun sailings</li>
+            </ul>
+            <a href="#contact" class="btn btn-cruise">Inquire Now →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WAVE -->
+  <div class="wave-section wave-flip">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,30 C360,0 720,60 1080,30 C1260,15 1380,40 1440,30 L1440,0 L0,0 Z" fill="#0a3d4e"/>
+    </svg>
+  </div>
+
+  <!-- CARNIVAL LISTINGS -->
+  <section class="carnival" id="carnival">
+    <div class="container">
+      <p class="section-eyebrow">World Carnivals</p>
+      <h2 class="section-title">Celebrate the World<br><em>in Style</em></h2>
+      <p class="section-sub">Pre-booked accommodations for the world's most iconic carnival celebrations. Reserve your spot — spaces are extremely limited.</p>
+
+      <div class="carnival-grid">
+
+        <!-- Carnival Listing 1 -->
+        <div class="carnival-card">
+          <div class="carnival-img placeholder-img">
+            <div class="placeholder-label">Carnival Event Photo</div>
+            <div class="carnival-status available">Available</div>
+          </div>
+          <div class="carnival-body">
+            <div class="carnival-event-tag">🎭 [Event Name]</div>
+            <h3>[City, Country]</h3>
+            <div class="carnival-meta">
+              <span>📅 [Dates]</span>
+              <span>🏨 [Hotel Name]</span>
+            </div>
+            <p>[Short description of the event and why this accommodation is special — location, included perks, etc.]</p>
+            <div class="carnival-price">
+              <span class="price-label">Starting from</span>
+              <span class="price-amount">$[XXX] <small>/ person</small></span>
+            </div>
+            <a href="#" class="btn btn-primary carnival-btn" data-event="carnival1">Reserve My Spot</a>
+          </div>
+        </div>
+
+        <!-- Carnival Listing 2 -->
+        <div class="carnival-card">
+          <div class="carnival-img placeholder-img">
+            <div class="placeholder-label">Carnival Event Photo</div>
+            <div class="carnival-status available">Available</div>
+          </div>
+          <div class="carnival-body">
+            <div class="carnival-event-tag">🎉 [Event Name]</div>
+            <h3>[City, Country]</h3>
+            <div class="carnival-meta">
+              <span>📅 [Dates]</span>
+              <span>🏨 [Hotel Name]</span>
+            </div>
+            <p>[Short description of the event and why this accommodation is special — location, included perks, etc.]</p>
+            <div class="carnival-price">
+              <span class="price-label">Starting from</span>
+              <span class="price-amount">$[XXX] <small>/ person</small></span>
+            </div>
+            <a href="#" class="btn btn-primary carnival-btn" data-event="carnival2">Reserve My Spot</a>
+          </div>
+        </div>
+
+        <!-- Carnival Listing 3 -->
+        <div class="carnival-card">
+          <div class="carnival-img placeholder-img">
+            <div class="placeholder-label">Carnival Event Photo</div>
+            <div class="carnival-status limited">Limited Spots</div>
+          </div>
+          <div class="carnival-body">
+            <div class="carnival-event-tag">🌺 [Event Name]</div>
+            <h3>[City, Country]</h3>
+            <div class="carnival-meta">
+              <span>📅 [Dates]</span>
+              <span>🏨 [Hotel Name]</span>
+            </div>
+            <p>[Short description of the event and why this accommodation is special — location, included perks, etc.]</p>
+            <div class="carnival-price">
+              <span class="price-label">Starting from</span>
+              <span class="price-amount">$[XXX] <small>/ person</small></span>
+            </div>
+            <a href="#" class="btn btn-primary carnival-btn" data-event="carnival3">Reserve My Spot</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-overlay" id="booking-modal">
+    <div class="modal">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-header">
+        <h3>Reserve Your Spot 🐚</h3>
+        <p>Complete the form below and I'll be in touch within 24 hours to confirm your reservation.</p>
+      </div>
+      <div class="modal-body">
+        <iframe id="booking-iframe"
+          src="https://docs.google.com/forms/d/e/[YOUR-GOOGLE-FORM-ID]/viewform?embedded=true"
+          width="100%"
+          height="520"
+          frameborder="0"
+          marginheight="0"
+          marginwidth="0">
+          Loading form…
+        </iframe>
+        <p class="form-placeholder-note">[Replace the iframe src with your actual Google Form embed link]</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- WAVE -->
+  <div class="wave-section">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,20 C480,60 960,0 1440,40 L1440,60 L0,60 Z" fill="#0a3d4e"/>
+    </svg>
+  </div>
+
+  <!-- QUIZ -->
+  <section class="quiz-section" id="quiz">
+    <div class="container">
+      <p class="section-eyebrow light">✦ Interactive ✦</p>
+      <h2 class="section-title light">Which Cruise is<br><em>Calling Your Soul?</em></h2>
+      <p class="section-sub light">5 questions. Instant results. Your perfect voyage is waiting.</p>
+
+      <div class="quiz-container" id="quiz-container">
+
+        <!-- Progress bar -->
+        <div class="quiz-progress">
+          <div class="quiz-progress-bar" id="quiz-progress-bar"></div>
+        </div>
+        <p class="quiz-progress-label" id="quiz-progress-label">Question 1 of 5</p>
+
+        <!-- Q1 -->
+        <div class="quiz-step active" data-step="1">
+          <h3 class="quiz-question">What's your ideal vacation vibe?</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-value="party">🥂 Cocktails, dancing & no agenda</button>
+            <button class="quiz-option" data-value="magic">✨ Pure magic & wonder for the whole family</button>
+            <button class="quiz-option" data-value="wild">🌿 Raw nature & once-in-a-lifetime wildlife</button>
+            <button class="quiz-option" data-value="culture">🎭 Culture, festivals & celebrating with the world</button>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="quiz-step" data-step="2">
+          <h3 class="quiz-question">Who are you bringing?</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-value="solo">Just me 👑</button>
+            <button class="quiz-option" data-value="couple">My partner 💑</button>
+            <button class="quiz-option" data-value="friends">My girls / crew 🥳</button>
+            <button class="quiz-option" data-value="family">The whole family 👨‍👩‍👧‍👦</button>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="quiz-step" data-step="3">
+          <h3 class="quiz-question">How do you feel about kids on your vacation?</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-value="nokids">Hard no — adults only please 🙅‍♀️</button>
+            <button class="quiz-option" data-value="kidsfine">They're fine, I don't mind either way</button>
+            <button class="quiz-option" data-value="kidslove">I love kids — I'm bringing mine! 👶</button>
+            <button class="quiz-option" data-value="kidsgreat">The more the merrier — family atmosphere!</button>
+          </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="quiz-step" data-step="4">
+          <h3 class="quiz-question">Pick your dream view from the deck:</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-value="tropical">Turquoise Caribbean water 🌊</button>
+            <button class="quiz-option" data-value="glacier">A massive glacier slowly calving 🧊</button>
+            <button class="quiz-option" data-value="castle">European coastlines & castles 🏰</button>
+            <button class="quiz-option" data-value="festival">A city lit up for a massive street festival 🎆</button>
+          </div>
+        </div>
+
+        <!-- Q5 — Budget -->
+        <div class="quiz-step" data-step="5">
+          <h3 class="quiz-question">What's your budget per person?</h3>
+          <div class="quiz-options">
+            <button class="quiz-option" data-value="budget1">Under $1,000 — keep it affordable</button>
+            <button class="quiz-option" data-value="budget2">$1,000–$2,500 — mid-range comfort</button>
+            <button class="quiz-option" data-value="budget3">$2,500–$5,000 — treat yourself</button>
+            <button class="quiz-option" data-value="budget4">$5,000+ — full luxury, no limits</button>
+          </div>
+        </div>
+
+        <!-- Email gate -->
+        <div class="quiz-step" data-step="6">
+          <h3 class="quiz-question">Your perfect cruise match is ready! 🐚</h3>
+          <p class="quiz-sub">Enter your details to unlock your result and get personalized cruise recommendations straight to your inbox.</p>
+          <div class="quiz-form">
+            <div class="quiz-form-group">
+              <input type="text" id="quiz-name" placeholder="Your first name" class="quiz-input">
+            </div>
+            <div class="quiz-form-group">
+              <input type="email" id="quiz-email" placeholder="Your email address" class="quiz-input">
+            </div>
+            <div class="quiz-form-group quiz-consent">
+              <label class="consent-label">
+                <input type="checkbox" id="quiz-consent">
+                <span>I agree to receive travel tips and cruise offers from Shello Travels. Unsubscribe anytime. <a href="/privacy" target="_blank">Privacy Policy</a></span>
+              </label>
+            </div>
+            <button class="btn btn-primary btn-full" id="quiz-submit">Show My Cruise Match ✦</button>
+          </div>
+        </div>
+
+        <!-- Result -->
+        <div class="quiz-step quiz-result" data-step="7">
+          <div class="result-icon" id="result-icon">🐚</div>
+          <h3 class="result-title" id="result-title">Your Perfect Cruise Is...</h3>
+          <div class="result-cruise" id="result-cruise">Virgin Voyages</div>
+          <p class="result-desc" id="result-desc">Result description goes here based on their answers.</p>
+          <div class="result-budget" id="result-budget"></div>
+          <div class="result-actions">
+            <a href="#contact" class="btn btn-primary">Book This Cruise 🚢</a>
+            <button class="btn btn-outline-light" id="quiz-retake">Retake Quiz</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WAVE -->
+  <div class="wave-section wave-flip" style="background:#0a3d4e">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,40 C360,0 720,60 1080,20 C1260,5 1380,50 1440,30 L1440,0 L0,0 Z" fill="#faf7f2"/>
+    </svg>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <div class="about-img placeholder-img tall">
+            <div class="placeholder-label">Your Photo Here</div>
+          </div>
+          <div class="about-img-accent"></div>
+        </div>
+        <div class="about-content">
+          <p class="section-eyebrow">Meet Your Agent</p>
+          <h2 class="section-title">Hi, I'm<br><em>[Your Name]</em></h2>
+          <p>[Paragraph 1 — your story, how you got into travel, why cruises specifically. Make it personal and warm.]</p>
+          <p>[Paragraph 2 — your specialties, what makes you different, what your clients say about working with you.]</p>
+          <div class="about-badges">
+            <span class="about-badge">🐚 Cruise Specialist</span>
+            <span class="about-badge">✈️ Inteletravel Agent</span>
+            <span class="about-badge">🌊 Virgin Voyages Expert</span>
+            <span class="about-badge">🏰 Disney Cruise Advisor</span>
+          </div>
+          <a href="#contact" class="btn btn-primary">Let's Plan Your Trip</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <p class="section-eyebrow">Happy Travelers</p>
+      <h2 class="section-title">What They're<br><em>Saying</em></h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"[Placeholder testimonial — ask a past client for a quote about their experience booking with you.]"</p>
+          <div class="testimonial-author">— [Client Name], [Trip type]</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"[Placeholder testimonial — what did booking with a mermaid travel agent feel like? What made it special?]"</p>
+          <div class="testimonial-author">— [Client Name], [Trip type]</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"[Placeholder testimonial — results, savings, or a moment from the trip they'll never forget.]"</p>
+          <div class="testimonial-author">— [Client Name], [Trip type]</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wave-section" style="margin-bottom:0">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,30 C360,60 720,0 1080,40 C1260,55 1380,15 1440,30 L1440,60 L0,60 Z" fill="#0a3d4e"/>
+      </svg>
+    </div>
+    <div class="contact-inner">
+      <div class="container">
+        <p class="section-eyebrow light">Ready to Sail?</p>
+        <h2 class="section-title light">Let's Plan Your<br><em>Dream Voyage</em></h2>
+        <p class="section-sub light">Fill out the form below and your mermaid travel agent will be in touch within 24 hours.</p>
+        <div class="contact-grid">
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contact-form" action="https://formspree.io/f/[YOUR-FORMSPREE-ID]" method="POST">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>First Name</label>
+                  <input type="text" name="first_name" placeholder="Your first name" required>
+                </div>
+                <div class="form-group">
+                  <label>Last Name</label>
+                  <input type="text" name="last_name" placeholder="Your last name" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="your@email.com" required>
+              </div>
+              <div class="form-group">
+                <label>Phone (optional)</label>
+                <input type="tel" name="phone" placeholder="Your phone number">
+              </div>
+              <div class="form-group">
+                <label>I'm interested in...</label>
+                <select name="cruise_type">
+                  <option value="">Select a cruise type</option>
+                  <option value="virgin">Virgin Voyages</option>
+                  <option value="disney">Disney Cruise Line</option>
+                  <option value="alaska">Alaska Cruise</option>
+                  <option value="carnival_event">World Carnival Package</option>
+                  <option value="not_sure">Not sure yet — help me decide!</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Tell me about your dream trip</label>
+                <textarea name="message" rows="4" placeholder="Dates, group size, budget, any details you have..."></textarea>
+              </div>
+              <div class="form-group consent-group">
+                <label class="consent-label">
+                  <input type="checkbox" name="consent" required>
+                  <span>I agree to receive travel tips and cruise offers from Shello Travels. Unsubscribe anytime. <a href="/privacy.html">Privacy Policy</a></span>
+                </label>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Send My Inquiry 🐚</button>
+            </form>
+          </div>
+          <div class="contact-info">
+            <div class="contact-info-card">
+              <h4>Other ways to reach me</h4>
+              <div class="contact-item">
+                <span class="contact-icon">📧</span>
+                <span>[your@email.com]</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📱</span>
+                <span>[Your phone or WhatsApp]</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📸</span>
+                <span>[@shellotravels on Instagram]</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">👤</span>
+                <span>[Facebook page link]</span>
+              </div>
+              <div class="response-note">
+                <span>⏱️</span>
+                <span>I respond to all inquiries within 24 hours</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">🐚 Shello Travels</div>
+          <p>Your mermaid guide to the seven seas. Cruise travel, curated with magic.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Facebook">👤</a>
+            <a href="#" aria-label="TikTok">🎵</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="#cruises">Virgin Voyages</a></li>
+            <li><a href="#cruises">Disney Cruise Line</a></li>
+            <li><a href="#cruises">Alaska Cruises</a></li>
+            <li><a href="#carnival">World Carnivals</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#quiz">Cruise Quiz</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="/privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Shello Travels. All rights reserved. | Hosted by Inteletravel</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
