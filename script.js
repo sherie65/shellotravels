@@ -1,7 +1,27 @@
 // ── NAV SCROLL ──
 const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 40);
+
+function updateNav() {
+  if (window.scrollY < 10) {
+    nav.classList.add('at-top');
+    nav.classList.remove('scrolled');
+  } else {
+    nav.classList.remove('at-top');
+    nav.classList.add('scrolled');
+  }
+}
+
+// Run on load and on every scroll
+updateNav();
+window.addEventListener('scroll', updateNav);
+
+// Re-check after anchor clicks finish animating
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', () => {
+    setTimeout(updateNav, 50);
+    setTimeout(updateNav, 400);
+    setTimeout(updateNav, 800);
+  });
 });
 
 // ── HAMBURGER ──
@@ -102,7 +122,6 @@ function showResult(a) {
   const desc = document.getElementById('result-desc');
   const budget = document.getElementById('result-budget');
 
-  // Determine cruise match
   let cruise = '';
   let emoji = '';
   let description = '';
@@ -114,7 +133,6 @@ function showResult(a) {
   const view = a.q4;
   const budgetTier = a.q5;
 
-  // Logic
   if (kids === 'nokids' || vibe === 'party') {
     cruise = 'Virgin Voyages';
     emoji = '🥂';
@@ -137,7 +155,6 @@ function showResult(a) {
     description = `Based on your answers, the magic of Disney Cruise Line matches your vibe perfectly. Family-friendly, immersive, and genuinely extraordinary — this is a cruise experience that creates memories that last decades.`;
   }
 
-  // Budget message
   const budgetMessages = {
     budget1: '💰 Budget: Under $1,000/person — great news, there are options! Let\'s talk.',
     budget2: '💰 Budget: $1,000–$2,500/person — this opens up a lot of beautiful options.',

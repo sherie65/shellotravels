@@ -150,6 +150,14 @@ ul { list-style: none; }
   z-index: 100;
   transition: all var(--transition);
   padding: 0;
+  background: rgba(10,61,78,0.96);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 20px rgba(0,0,0,0.15);
+}
+.nav.at-top {
+  background: transparent;
+  backdrop-filter: none;
+  box-shadow: none;
 }
 .nav.scrolled {
   background: rgba(10,61,78,0.96);
